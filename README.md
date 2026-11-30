@@ -69,3 +69,42 @@ Wake Technical Community College
 Responsive Web Frameworks - Final Project
 
 2026
+
+## Image Credits
+
+WeatherWise uses the following background images to 
+visually represent different weather conditions.
+
+### Cloudy Background (cloudy.jpg)
+- Photographer: engin akyurt
+- Image Title: Dark storm clouds gathering in the sky
+- Website: Unsplash
+- Published: January 26, 2026
+- Source URL: https://unsplash.com/photos/dark-storm-clouds-gathering-in-the-sky-jYjuUXgi2NU
+- License: Unsplash License
+- License URL: https://unsplash.com/license
+
+### Rainy Background (rainy.jpg)
+- Photographer: Valentin Müller
+- Image Title: Dew drops on glass panel
+- Website: Unsplash
+- Published: August 14, 2018
+- Source URL: https://unsplash.com/photos/dew-drops-on-glass-panel-bWtd1ZyEy6w
+- License: Unsplash License
+- License URL: https://unsplash.com/license
+
+### Sunny Background (sunny.jpg)
+- Photographer: mosi knife
+- Image Title: White and blue cloud formation
+- Website: Unsplash
+- Published: November 2, 2018
+- Source URL: https://unsplash.com/photos/white-and-blue-cloud-formation--PVgDgKXgZA
+- License: Unsplash License
+- License URL: https://unsplash.com/license
+
+All background images are used under the Unsplash License.
+
+## Data and Icon Credits
+
+- Weather data and weather icons: https://www.weatherapi.com/
+- Weather chart visualization: https://www.chartjs.org/
